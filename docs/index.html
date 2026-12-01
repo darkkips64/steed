@@ -42,14 +42,14 @@
             <div class="cta-row">
               <a
                 class="btn btn-primary"
-                href="https://github.com/darkkips64/steed/releases/download/v0.1.0/steed-arm64-release.apk"
+                href="https://github.com/darkkips64/steed/releases/download/v0.1.1/steed-universal-release.apk"
               >
                 Download for Android
-                <small>APK · ARM64</small>
+                <small>APK · Universal</small>
               </a>
               <a
                 class="btn btn-secondary"
-                href="https://github.com/darkkips64/steed/releases/download/v0.1.0/Steed_0.1.0_x64-setup.exe"
+                href="https://github.com/darkkips64/steed/releases/download/v0.1.1/Steed_0.1.1_x64-setup.exe"
               >
                 Download for Windows
                 <small>Installer · x64</small>
@@ -99,47 +99,47 @@
         <div class="container">
           <span class="eyebrow">DOWNLOADS</span>
           <h2>Pick your platform</h2>
-          <p class="section-lead">Version 0.1.0 · Released for the December 2026 revision window.</p>
+          <p class="section-lead">Version 0.1.1 · Released for the December 2026 revision window.</p>
           <div class="download-grid">
             <a
               class="download-card"
-              href="https://github.com/darkkips64/steed/releases/download/v0.1.0/steed-arm64-release.apk"
+              href="https://github.com/darkkips64/steed/releases/download/v0.1.1/steed-universal-release.apk"
             >
               <span class="platform-icon">◆</span>
               <div>
                 <h3>Android</h3>
-                <p>Signed APK for ARM64 phones and tablets. About 11 MB.</p>
-                <code>steed-arm64-release.apk</code>
+                <p>Signed universal APK for phones, tablets, and emulators. About 36 MB.</p>
+                <code>steed-universal-release.apk</code>
               </div>
               <span class="arrow">↗</span>
             </a>
             <a
               class="download-card"
-              href="https://github.com/darkkips64/steed/releases/download/v0.1.0/Steed_0.1.0_x64-setup.exe"
+              href="https://github.com/darkkips64/steed/releases/download/v0.1.1/Steed_0.1.1_x64-setup.exe"
             >
               <span class="platform-icon">▣</span>
               <div>
                 <h3>Windows</h3>
                 <p>Standard installer for Windows 10/11 x64. About 2 MB.</p>
-                <code>Steed_0.1.0_x64-setup.exe</code>
+                <code>Steed_0.1.1_x64-setup.exe</code>
               </div>
               <span class="arrow">↗</span>
             </a>
             <a
               class="download-card"
-              href="https://github.com/darkkips64/steed/releases/download/v0.1.0/Steed_0.1.0_x64_en-US.msi"
+              href="https://github.com/darkkips64/steed/releases/download/v0.1.1/Steed_0.1.1_x64_en-US.msi"
             >
               <span class="platform-icon">▤</span>
               <div>
                 <h3>Windows MSI</h3>
                 <p>Alternative MSI package for managed installs.</p>
-                <code>Steed_0.1.0_x64_en-US.msi</code>
+                <code>Steed_0.1.1_x64_en-US.msi</code>
               </div>
               <span class="arrow">↗</span>
             </a>
             <a
               class="download-card"
-              href="https://github.com/darkkips64/steed/releases/download/v0.1.0/SHA256SUMS.txt"
+              href="https://github.com/darkkips64/steed/releases/download/v0.1.1/SHA256SUMS.txt"
             >
               <span class="platform-icon">✓</span>
               <div>
@@ -210,12 +210,12 @@
                 <li>When prompted, allow installation from unknown sources for your browser.</li>
                 <li>Tap the downloaded file, choose <strong>Install</strong>, then open Steed.</li>
               </ol>
-              <p class="hint">Requires Android 7.0+ on an ARM64 device.</p>
+              <p class="hint">Requires Android 7.0+. Supports ARM64, ARMv7, x86, and x86_64 devices.</p>
             </article>
             <article class="install-card">
               <h3>Windows</h3>
               <ol>
-                <li>Download <code>Steed_0.1.0_x64-setup.exe</code> and run it.</li>
+                <li>Download <code>Steed_0.1.1_x64-setup.exe</code> and run it.</li>
                 <li>
                   If SmartScreen warns about an unknown publisher, choose
                   <strong>More info → Run anyway</strong>.
@@ -261,6 +261,16 @@
               </p>
             </details>
             <details>
+              <summary>The install was blocked — what should I check?</summary>
+              <p>
+                First confirm the downloaded APK is <strong>36,342,160 bytes</strong>. Then allow
+                installation from unknown sources, and if Play Protect warns about an unverified
+                app choose <strong>More info → Install anyway</strong>. If an older copy of Steed is
+                already installed, uninstall it first. Version 0.1.1 is a universal APK supporting
+                all common Android processors.
+              </p>
+            </details>
+            <details>
               <summary>Can I change the exam times?</summary>
               <p>
                 Yes — the times are constants in <code>src-tauri/src/exams.rs</code>. Rebuild the
@@ -283,7 +293,7 @@
       <div class="container footer-inner">
         <div>
           <strong>STEED</strong>
-          <span>Daily focus guide · v0.1.0</span>
+          <span>Daily focus guide · v0.1.1</span>
         </div>
         <a href="https://github.com/darkkips64/steed">Source on GitHub ↗</a>
       </div>

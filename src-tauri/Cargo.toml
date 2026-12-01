@@ -1,6 +1,6 @@
 [package]
 name = "steed"
-version = "0.1.0"
+version = "0.1.1"
 description = "Daily focus guide for December revision"
 authors = ["Steed"]
 edition = "2021"

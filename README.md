@@ -15,9 +15,9 @@ Opening the app before 1 December shows a preview of Dec 1; the date picker and 
 ## Download
 
 - **Website:** https://darkkips64.github.io/steed/
-- **Android (ARM64 APK):** https://github.com/darkkips64/steed/releases/download/v0.1.0/steed-arm64-release.apk
-- **Windows installer:** https://github.com/darkkips64/steed/releases/download/v0.1.0/Steed_0.1.0_x64-setup.exe
-- **Checksums:** https://github.com/darkkips64/steed/releases/download/v0.1.0/SHA256SUMS.txt
+- **Android (universal APK):** https://github.com/darkkips64/steed/releases/download/v0.1.1/steed-universal-release.apk
+- **Windows installer:** https://github.com/darkkips64/steed/releases/download/v0.1.1/Steed_0.1.1_x64-setup.exe
+- **Checksums:** https://github.com/darkkips64/steed/releases/download/v0.1.1/SHA256SUMS.txt
 
 ## Requirements
 
