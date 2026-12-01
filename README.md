@@ -12,6 +12,13 @@ A small, distraction-free Tauri v2 desktop app that answers one question: **"Wha
 
 Opening the app before 1 December shows a preview of Dec 1; the date picker and ‹ / › controls let you jump to any day in the window.
 
+## Download
+
+- **Website:** https://darkkips64.github.io/steed/
+- **Android (ARM64 APK):** https://github.com/darkkips64/steed/releases/download/v0.1.0/steed-arm64-release.apk
+- **Windows installer:** https://github.com/darkkips64/steed/releases/download/v0.1.0/Steed_0.1.0_x64-setup.exe
+- **Checksums:** https://github.com/darkkips64/steed/releases/download/v0.1.0/SHA256SUMS.txt
+
 ## Requirements
 
 - Node.js 20+ and npm
